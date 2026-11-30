@@ -22,6 +22,7 @@ client = discord.Client(intents=intents)
     "Heishou Pack - Wu Branch Adept Yi Sang": "img/Heishou_Pack Yi_Sang.png",
     "The House of Spiders: The Index Nursefather Yi Sang": "img/The_Index Yi_Sang.png",
     "LCE E.G.O::Dimension Shredder Yi Sang" : "img/LCE_E.G.O_Dimension_Shredder_Yi_Sang_Full_Uptied.png",
+    "Haute Couture::Le Noir B3F Drying Room Yi Sang" : "img/Haute_Couture_Le_Noir_B3F_Drying_Room_Yi_Sang_Full_Uptied.png",
     "LCB Sinner Faust": "img/LCB Faust.png",
     "W Corp. L2 Cleanup Agent Faust": "img/W corp faust.png",
     "Lobotomy Corp. Remnant Faust": "img/Lobotomy_Corp Faust.png",
@@ -200,6 +201,7 @@ client = discord.Client(intents=intents)
     "Lobotomy E.G.O::Lamp Gregor": "img/Lobotomy_E.G.O_Lamp_Gregor_Full_Uptied.png",
     "LCE E.G.O::AEDD Gregor": "img/LCE_E.G.O_AEDD_Gregor_Full_Uptied.png",
     "Dawn Office Rep Gregor" : "img/Dawn_Office_Rep_Gregor_Full_Uptied.png",
+    "Haute Couture::Le Rouge B2F Skein Nest Gregor" : "img/Haute_Couture_Le_Rouge_B2F_Skein_Nest_Gregor_Full_Uptied.png"
 }
 
 에고목록 = {
@@ -323,9 +325,8 @@ client = discord.Client(intents=intents)
 }
 
 test = {
-    "쐐기 사무소 대표 오티스" : "img/Wedge_Office_Rep_Outis_Full_Uptied.png",
-    "쐐기 사무소 해결사 돈키호테, 싱클레어" : "img/Wedge_Office_Fixer_Don_Quixote_Full_Uptied.png",
-    "눈물로 벼려낸 검 홍루" : "img/The_Sword_Sharpened_with_Tears_Hong_Lu.png",
+    "Haute Couture::Le Noir B3F Drying Room Yi Sang" : "img/Haute_Couture_Le_Noir_B3F_Drying_Room_Yi_Sang_Full_Uptied.png",
+    "Haute Couture::Le Rouge B2F Skein Nest Gregor" : "img/Haute_Couture_Le_Rouge_B2F_Skein_Nest_Gregor_Full_Uptied.png",
 }
 
 # Discord 클라이언트 객체 생성
