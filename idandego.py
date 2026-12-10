@@ -86,6 +86,7 @@ client = discord.Client(intents=intents)
     "The Prince of La Manchaland Meursault": "img/The_Prince_of_La_Manchaland_Meursault_Full_Uptied.png",
     "Lobotomy E.G.O::Hornet【Alteration】Meursault": "img/Lobotomy_E.G.O_Hornet_Alteration_Meursault_Full_Uptied.png",
     "The Ring Fauvist Student Meursault" : "img/The_Ring_Fauvist_Student_Meursault_Full_Uptied.png",
+    "Heishou Pack - Si Branch Adept Meursault" : "img/Heishou_Pack_-_Si_Branch_Adept_Meursault_Full_Uptied.png",
     "LCB Sinner Hong Lu": "img/LCB_Sinner_Hong_Lu_Full.png",
     "Kurokumo Clan Wakashu Hong Lu": "img/Kurokumo_Clan_Wakashu_Hong_Lu_Full_Uptied.png",
     "Liu Assoc. South Section 5 Hong Lu": "img/Liu_Assoc._South_Section_5_Hong_Lu_Full_Uptied.png",
@@ -169,6 +170,7 @@ client = discord.Client(intents=intents)
     "Heishou Pack - You Branch Sinclair": "img/Heishou_Pack_-_You_Branch_Sinclair_Full_Uptied.png",
     "The House of Spiders: The Pinky Apprentice Sinclair": "img/The_House_of_Spiders_The_Pinky_Apprentice_Sinclair_Full_Uptied.png",
     "Haute Couture::The Crimson God of Le Rouge Sinclair" : "img/Haute_Couture_The_Crimson_God_of_Le_Rouge_Sinclair_Full_Uptied.png",
+    "Night Drifter of the Drunken Palm Sinclair" : "img/Night_Drifter_of_the_Drunken_Palm_Sinclair_Full_Uptied.png",
     "LCB Sinner Outis": "img/LCB_Sinner_Outis_Full.png",
     "Blade Lineage Salsu Outis": "img/Blade_Lineage_Salsu_Outis_Full_Uptied.png",
     "G Corp. Head Manager Outis": "img/G_Corp._Head_Manager_Outis_Full_Uptied.png",
@@ -284,6 +286,7 @@ client = discord.Client(intents=intents)
     "Christmas Nightmare Ishmael" : "img/Christmas_Nightmare_Ishmael.png",
     "Tidal Elegy Ishmael" : "img/Tidal_Elegy_Ishmael.png",
     "Blind Obsession Ishmael" : "img/Blind_Obsession_Ishmael.png",
+    "Tears of the Tarnished Blood [汚血泣淚] Ishmael" : "img/Tears_of_the_Tarnished_Blood_汚血泣淚_Ishmael.png",
     "What is Cast Rodion" : "img/What_is_Cast_Rodion.png",
     "Rime Shank Rodion" : "img/Rime_Shank_Rodion.png",
     "Effervescent Corrosion Rodion" : "img/Effervescent_Corrosion_Rodion.png",
@@ -325,8 +328,9 @@ client = discord.Client(intents=intents)
 }
 
 test = {
-    "Haute Couture::Le Noir B3F Drying Room Yi Sang" : "img/Haute_Couture_Le_Noir_B3F_Drying_Room_Yi_Sang_Full_Uptied.png",
-    "Haute Couture::Le Rouge B2F Skein Nest Gregor" : "img/Haute_Couture_Le_Rouge_B2F_Skein_Nest_Gregor_Full_Uptied.png",
+    "Tears of the Tarnished Blood [汚血泣淚] Ishmael" : "img/Tears_of_the_Tarnished_Blood_汚血泣淚_Ishmael.png",
+    "Night Drifter of the Drunken Palm Sinclair" : "img/Night_Drifter_of_the_Drunken_Palm_Sinclair_Full_Uptied.png",
+    "Heishou Pack - Si Branch Adept Meursault" : "img/Heishou_Pack_-_Si_Branch_Adept_Meursault_Full_Uptied.png",
 }
 
 # Discord 클라이언트 객체 생성
